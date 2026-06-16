@@ -45,7 +45,7 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.4.16",
-		"@playwright/test": "^1.60.0",
+		"@playwright/test": "^1.61.0",
 		"@tsconfig/strictest": "^2.0.5",
 		"@wordpress/env": "^11.8.0",
 		"@wordpress/interactivity": "^6.48.0",
